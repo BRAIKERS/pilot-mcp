@@ -1,6 +1,6 @@
 {
   "name": "pilot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pilot MCP: your Google Ads, Meta, TikTok, LinkedIn, GA4 and Search Console accounts in Gemini CLI, with Pilot's analyses.",
   "mcpServers": {
     "pilot": {

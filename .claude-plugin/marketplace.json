@@ -10,7 +10,7 @@
       "name": "pilot",
       "source": "./",
       "description": "Pilot MCP: your ad accounts, GA4 and Search Console in Claude, with Pilot's analyses and 167 skills.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "homepage": "https://pilot.braike.com/en/pilot-mcp",
       "license": "MIT",
       "category": "marketing"

@@ -49,8 +49,6 @@ https://app.pilot.braike.com/mcp
 - `pilot_budget_pacing`: campaigns that hit their cap and campaigns that underdeliver.
 - `pilot_account_concentration`: how many campaigns carry 80% of the spend.
 - `pilot_data_freshness`: how recent the figures are, and why one is missing.
-- `pilot_sentinel_alerts`: broken tracking, disconnected accounts, stopped campaigns, with the money at stake.
-- `pilot_get_objectives`: the client's targets (ROAS, CPA, volume) and actual progress.
 
 ## Plans
 
@@ -137,7 +135,7 @@ Once connected, ask:
 
 The [`skills/`](skills) folder holds the 167 Pilot skills: audits, reports, diagnoses and campaign changes, each written for the Pilot MCP tools. Each one declares in its front matter the tools it calls and whether it writes (`pilot-mcp-read-only`). A skill that writes asks for confirmation before any change.
 
-Install them with the CLI (`npx @braike/pilot skills install`), as a Claude Code plugin (above), or copy a folder into your assistant's skills directory. The catalogue with descriptions is on [pilot.braike.com/en/pilot-mcp/skills](https://pilot.braike.com/en/pilot-mcp/skills).
+Install them with the CLI (`npx @braike/pilot skills install`), with the `skills` tool (`npx skills add BRAIKERS/pilot-mcp`), as a Claude Code plugin (above), or copy a folder into your assistant's skills directory. The catalogue with descriptions is on [pilot.braike.com/en/pilot-mcp/skills](https://pilot.braike.com/en/pilot-mcp/skills).
 
 ## Security and data
 
