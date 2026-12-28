@@ -4,6 +4,8 @@
 
 <h1 align="center">Pilot MCP</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-braikers-pilot-mcp-122262e7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-braikers-pilot-mcp-122262e7)
+
 <p align="center">
   Your ad accounts inside Claude, ChatGPT, Cursor and any MCP client.<br>
   Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, GA4, Search Console and more, plus Pilot's own analyses.
